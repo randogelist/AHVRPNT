@@ -1,0 +1,293 @@
+{
+  "schema": 1,
+  "headline": "AHVR.zeroCountingMeasure_from_primePowers",
+  "fullModule": "AHVRPNT",
+  "moments": "AHVR.zeroCountingMeasure_from_primePowerMoments",
+  "momentsModule": "AHVRPrimeMoments",
+  "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lean": "d8b18978322de05a8f3dba51ef03cf5461676c17",
+  "modules": [
+    "AHVRPrimeArithmetic",
+    "AHVRPrimeBoundary",
+    "AHVRPrimeContinuation",
+    "AHVRPrimeEuler",
+    "AHVRPrimeGerm",
+    "AHVRPrimeGrowth",
+    "AHVRPrimeIdentification",
+    "AHVRPrimeMellin",
+    "AHVRPrimeMoments",
+    "AHVRPrimeRate",
+    "AHVRPrimeReconstruction",
+    "AHVRPrimeResponse",
+    "AHVRPrimeSpectral",
+    "AHVRPrimeTail",
+    "AHVRPrimeTaylor",
+    "AHVRPrimeZeros"
+  ],
+  "components": [
+    "AHVR.PrimeReconstruction.twistCoeff_eq_zero_of_not_isPrimePow",
+    "AHVR.PrimeReconstruction.primeSum_by_parts",
+    "AHVR.PrimeReconstruction.correctedResponse_tendsto_euler",
+    "AHVR.PrimeReconstruction.correctedPrimeSum_eq_finiteMellin",
+    "AHVR.PrimeReconstruction.correctedPrimeSum_sub_fullMellin",
+    "AHVR.PrimeReconstruction.fullMellin_eq_correctedResponse",
+    "AHVR.PrimeReconstruction.eventually_mellin_endpoint_bound",
+    "AHVR.PrimeReconstruction.eventually_scaled_mellin_tail_bound",
+    "AHVR.PrimeReconstruction.primeTailRate_tendsto_zero",
+    "AHVR.PrimeReconstruction.multiplicity_pos_iff",
+    "AHVR.PrimeReconstruction.finite_zeros_on_compact",
+    "AHVR.PrimeReconstruction.characterResponse_scaled_tendsto",
+    "AHVR.PrimeReconstruction.poissonIdentity_of_characterWitness",
+    "AHVR.PrimeReconstruction.multiplicity_eq_spectral_fiber",
+    "AHVR.PrimeReconstruction.spectrumStatistic_eq_zeroStatistic",
+    "AHVR.PrimeReconstruction.poisson_spectrum_weak_limit",
+    "AHVR.PrimeReconstruction.zeroStatistic_from_logDerivative",
+    "AHVR.zeroCountingMeasure_from_continuedPrimePowers",
+    "AHVR.principal_zeroCountingMeasure_from_continuedPrimePowers",
+    "AHVR.PrimeReconstruction.boundaryPrimeEstimate_of_characterPNT",
+    "AHVR.zeroCountingMeasure_from_primePowers_of_characterPNT",
+    "AHVR.PrimeReconstruction.hasSum_primePowerMoment",
+    "AHVR.PrimeReconstruction.primePowerMoment_summable_norm",
+    "AHVR.PrimeReconstruction.eulerGerm_iteratedDeriv_eq_primePowerMoment",
+    "AHVR.PrimeReconstruction.hasSum_primeMomentResponse",
+    "AHVR.principal_zeroCountingMeasure_from_primePowerMoments"
+  ],
+  "arithmeticBridgeModule": "AHVRPrimeExplicitFormula",
+  "arithmeticBridgeEndpoints": [
+    "AHVR.PrimeReconstruction.logWeightedPrimeSum_succ_sub",
+    "AHVR.PrimeReconstruction.dyadic_zero_reciprocal_bound",
+    "AHVR.PrimeReconstruction.rawCharacterEstimate_of_truncatedExplicitFormula",
+    "AHVR.zeroCountingMeasure_from_primePowers_of_explicitFormula_and_zeroCounts"
+  ],
+  "zeroCountModule": "AHVRPrimeCount",
+  "zeroCountEndpoints": [
+    "AHVR.PrimeReconstruction.digamma_re_ofReal_le_log",
+    "AHVR.PrimeReconstruction.lFunction_order_eq_multiplicity",
+    "AHVR.PrimeReconstruction.characterDyadicZeroCount_of_ahvr",
+    "AHVR.zeroCountingMeasure_from_primePowers_of_explicitFormula"
+  ],
+  "files": [
+    {
+      "path": "audit/ArithmeticBridge.lean",
+      "sha256": "7dcd0f69890ad156b24761ab88645e07061805dc06b25aa386c8c00db957816a"
+    },
+    {
+      "path": "audit/Closure.lean",
+      "sha256": "3849fcd978d2cc66665c9cbcdea3efe2988a75597d22df029731d55cb7fa5283"
+    },
+    {
+      "path": "audit/Components.lean",
+      "sha256": "8905bd59c9b1776795711fd469ccb6ed852f7aba4286425f1c29fbded09104a3"
+    },
+    {
+      "path": "audit/Moments.lean",
+      "sha256": "05aa576da1fe1644d7d6860b666e45ff57b9f73db6b63b4ae5ecb8e297c47d06"
+    },
+    {
+      "path": "audit/ZeroCount.lean",
+      "sha256": "6afcc7fabc36e10911a317d58b95e7707a4f88175ed1a7c76621472cb183c9a7"
+    },
+    {
+      "path": "lake-manifest.json",
+      "sha256": "e1753e8ee2fae0723a09fad43bd42eca73170d69c306485e79c0fc1973f09e7f"
+    },
+    {
+      "path": "lakefile.toml",
+      "sha256": "44845c43e9ba47d8a5d7b1c49a10cd5ecfb72c216a68a270296b882209a78b20"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    {
+      "path": "src/AHVRPNT.lean",
+      "sha256": "c921714b2127cd85ca09101a60ade0e8b8ab128c5b8153d1c5c6121d8e4cebc6"
+    },
+    {
+      "path": "src/AHVRPrimeArithmetic.lean",
+      "sha256": "2149a0a73a54bf9cb186d5289b906644d9fdc4c35519400b42dc3eee29f094e9"
+    },
+    {
+      "path": "src/AHVRPrimeBoundary.lean",
+      "sha256": "7bb332bb59ae1c19245e9b7dd2de49a295aa05ef37cba3d8af2350162553734f"
+    },
+    {
+      "path": "src/AHVRPrimeContinuation.lean",
+      "sha256": "d02cc9c16480f916d4a1bdffc2f906d1fa7465a99ddccc8022ed78f2a7893ea0"
+    },
+    {
+      "path": "src/AHVRPrimeCount.lean",
+      "sha256": "ddac66cfe44c2481b35e4ea4d2951ba7fbb4cf6c48e578c0f806994ccba98c8a"
+    },
+    {
+      "path": "src/AHVRPrimeEuler.lean",
+      "sha256": "56d52b94cbe228b9ccb628ea161b26c5c3e9535a7c646e7bbbee71052afca27f"
+    },
+    {
+      "path": "src/AHVRPrimeExplicitFormula.lean",
+      "sha256": "2428971a8b7fd73c8a52e4ab1e9ee0cbf7aa98d6fc0c51420bfdea48f78a0037"
+    },
+    {
+      "path": "src/AHVRPrimeGerm.lean",
+      "sha256": "6d6702a62cc4e1c81d8b5de6d4fbe920ee42fe5c5e4824a11c7f7e94bdacc508"
+    },
+    {
+      "path": "src/AHVRPrimeGrowth.lean",
+      "sha256": "ee46cc8f735fd822bdbd94eedc5f283d54e3fbce97f23b6fc7d8d69804677e01"
+    },
+    {
+      "path": "src/AHVRPrimeIdentification.lean",
+      "sha256": "e6610ce2fd3a00bbd1d84930824110eb2efb7d6dfc9ae649e81ada5d386d76b3"
+    },
+    {
+      "path": "src/AHVRPrimeLogCutoff.lean",
+      "sha256": "4a589d2737c7c8cea0bda83f5600d2f1338a6f062141c0be7d7c86adf98963cd"
+    },
+    {
+      "path": "src/AHVRPrimeMellin.lean",
+      "sha256": "8bd03bfc45111d17b14318aa43c444a29bce8ed11f8b747db554950aec7cc963"
+    },
+    {
+      "path": "src/AHVRPrimeMoments.lean",
+      "sha256": "2448e92c6eeffaf9d8514000f1221508b7eab05b1ee114def6fbfbfe878cf607"
+    },
+    {
+      "path": "src/AHVRPrimeOrderTransfer.lean",
+      "sha256": "1fc6c785633f5308cc6701ed60baacfdb848496ae4d456bc3ab35f6fdc91cc60"
+    },
+    {
+      "path": "src/AHVRPrimeRate.lean",
+      "sha256": "bb443beb7bcb7f71bdf87c77122376eb84dd821bc3401dabcc5a9238af7d8bf5"
+    },
+    {
+      "path": "src/AHVRPrimeRealDigamma.lean",
+      "sha256": "dd55a2d3641eff5bc9c2c60711a09cc700d689ec28007409595a8603d6bfefdd"
+    },
+    {
+      "path": "src/AHVRPrimeRealResponse.lean",
+      "sha256": "16352133984a69125dd615eb8d4f9f802ec46d29f4804a4a3c26c38fbf3b85b9"
+    },
+    {
+      "path": "src/AHVRPrimeReconstruction.lean",
+      "sha256": "bb8397e29db564bc64a1a175d93abfec62efa14eec00c7324faa7ce75709453d"
+    },
+    {
+      "path": "src/AHVRPrimeResponse.lean",
+      "sha256": "3c32562e2af74cba3707cc9a3d83391ce5c82193318b93288f467bd670be236b"
+    },
+    {
+      "path": "src/AHVRPrimeSpectral.lean",
+      "sha256": "f06b25d37f048e0b8626e7d355608372a75310b451dfdc9c6e29db26b87b1dce"
+    },
+    {
+      "path": "src/AHVRPrimeTail.lean",
+      "sha256": "1b22e0a600358c75cb47c2ee4d32426529e934121a2b7156004df4c67cfc9cd7"
+    },
+    {
+      "path": "src/AHVRPrimeTaylor.lean",
+      "sha256": "9b9409f6580ea3783d1331ba5fc625a7bbf240515acfc40621f361cb2aa87454"
+    },
+    {
+      "path": "src/AHVRPrimeTruncatedImport.lean",
+      "sha256": "22ec3f6b3b238200429f7071d8ddb423a170478eab6495af78e7792d51c2dc50"
+    },
+    {
+      "path": "src/AHVRPrimeWideKernel.lean",
+      "sha256": "6f1048d44244ae406c2a10cddaf5ad011a81e0f27dc8c26683fd0f6bceb0f42f"
+    },
+    {
+      "path": "src/AHVRPrimeZeroSum.lean",
+      "sha256": "566ba1c099e09934343ce2bea90af400d7860492c0fd239fdba1447c8d131470"
+    },
+    {
+      "path": "src/AHVRPrimeZeros.lean",
+      "sha256": "12ce69b60cb7b19d6de210e9d4a94813da1708d3c065ac35f93c25450b4004d6"
+    },
+    {
+      "path": "src/DonorPsiCenter.lean",
+      "sha256": "8bc1c4523b5ef0bcbfc1db7721d33b93322ec9148ca002875eb9a1a67b6163f3"
+    }
+  ],
+  "baseFiles": [
+    {
+      "path": "lake-manifest.json",
+      "sha256": "2ab4d14879409184802c6228b77e6d7f4253c2b9bbd62279518de05f34556aa7"
+    },
+    {
+      "path": "lakefile.toml",
+      "sha256": "419aaf494fff9d7127c29d9e4671af0e5d45979caaa9ec8848b4a55bd0982b3b"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    {
+      "path": "src/AHVRAssembly.lean",
+      "sha256": "016db99ff0a6d7bbcdabff1bdc7570ea0e67a650330588923cf19bdf07e1236c"
+    },
+    {
+      "path": "src/AHVRBuild.lean",
+      "sha256": "a5ac3fed253fc77e2a40bc3fae727ce52aa0932ec66dc9f101a17f03de865fba"
+    },
+    {
+      "path": "src/AHVRCharacter.lean",
+      "sha256": "6fd6fa3c9fe9a0386fad1767d576637c71d2688e302fccecc508b7e5ff761d6b"
+    },
+    {
+      "path": "src/AHVRCharacterReflection.lean",
+      "sha256": "f2980ae338705d40bb3be7d17442b305a1023cfdde2e870063a568a9a6d81c36"
+    },
+    {
+      "path": "src/AHVRDiagonal.lean",
+      "sha256": "cc39438020e28e3d3c484eb8d1f3f2e05da2c66da80f56b1062b4dbb1b4faff7"
+    },
+    {
+      "path": "src/AHVRForward.lean",
+      "sha256": "072df9779c738548bf72c3d83730c131bc3659447fbffd0ac51377d2de9fbeaf"
+    },
+    {
+      "path": "src/AHVRHadamard.lean",
+      "sha256": "67bbe4e16ec3546782f43299570a53dd1f808c5200c520686a518c8bc1014a07"
+    },
+    {
+      "path": "src/AHVRODE.lean",
+      "sha256": "9645320f7e0b856365ce2a09093c766187d7918b579394114745553bef9c3dfd"
+    },
+    {
+      "path": "src/AHVRPrincipal.lean",
+      "sha256": "d08edf84ef4e3f491f24a6360fa33bc9abdd238b07ebc16350e5d6c20c4eaf22"
+    },
+    {
+      "path": "src/AHVRReverse.lean",
+      "sha256": "59c7e4853b7b3135973786da5c913e47e960c388f44dfed7a71390b20c8f0d0d"
+    },
+    {
+      "path": "src/AHVRSelfAdjoint.lean",
+      "sha256": "ba0d1c6a4924eaf8ae7c23249076422115f601aa639ba957f9705abb661b6a99"
+    },
+    {
+      "path": "src/AHVRUniqueness.lean",
+      "sha256": "5359d0429231059f03dbdcee635f51b3ef6bf451e47cc82c07b5d06c5c75bfa2"
+    }
+  ],
+  "runner": [
+    {
+      "path": "Run.cmd",
+      "sha256": "4908aa9d776834f27dd3cda4effad39510d44663aed2f0ba049c9e9d8677a3f0"
+    },
+    {
+      "path": "Run.ps1",
+      "sha256": "78cdf129bd5da41facdebefcb5946898c52ed5cb6d300845f3353550abc200a4"
+    },
+    {
+      "path": "Support.ps1",
+      "sha256": "0922acb9dd6d848f909edc3c7f5cdfe317d6ac93a4cc2639a29c80339ce72198"
+    }
+  ],
+  "upstream": {
+    "repository": "leanprover-community/riemann-hypothesis",
+    "commit": "40e56bab026552e089d7afcfeff08d2defb9c005",
+    "moduleCount": 20,
+    "sha256": "12fba0ea323b180419704029927a5d001a5299e2934f51204d098876d1da2557"
+  }
+}
